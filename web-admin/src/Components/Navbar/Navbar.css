@@ -1,0 +1,94 @@
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  padding: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: relative;
+  z-index: 1000;
+}
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo-icon {
+  height: 40px;
+  width: auto;
+  margin-right: 6px;  /* spacing between icon and text-logo */
+}
+
+
+
+.logo {
+  height: 40px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #000;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+ul li a {
+  text-decoration: none;   
+  color: #000;            
+  font-weight: bold;       
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.3s ease;
+}
+
+ul li a:hover {
+  color: #007bff;          
+}
+
+.active-link {
+  color: #007bff;          
+}
+
+.nav-icon {
+  font-size: 18px;
+  transition: transform 0.3s ease, color 0.3s ease;
+  color: #000;
+}
+
+/* Icon hover effect */
+.hovered-icon {
+  color: #007bff;           
+  transform: scale(1.2);    
+}
+
+/* Search Box */
+.search-box {
+  background: #f0f0f0;
+  padding: 5px 10px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 5px;
+  font-size: 14px;
+}
+.logo-icon {
+  height: 50px;  /* adjust size of your small icon */
+  width: auto;
+  margin-right: 2px;
+}
+
+
+
+

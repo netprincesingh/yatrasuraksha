@@ -1,0 +1,27 @@
+# We can remove the version, as it's no longer needed in modern Docker Compose
+services:
+  # 1. Renamed the service to match your desired image name
+  yatrasuraksha-express:
+    build: .
+    image: yatrasuraksha-express # This name is used for the built image
+    container_name: yatrasuraksha-express-container # Explicit name for the running container
+    ports:
+      - "3000:3000"
+    environment:
+      # 2. IMPORTANT: Updated the hostname to match the new database service name
+      - MONGO_URI=mongodb://yatrasuraksha-db:27017/yatrasuraksha-db
+    depends_on:
+      - yatrasuraksha-db # Update this dependency as well
+
+  # 3. Renamed the database service for clarity
+  yatrasuraksha-db:
+    image: mongo:latest # Always use the official image here
+    container_name: yatrasuraksha-db-container # Explicit name for the running container
+    ports:
+      - "27018:27017"
+    volumes:
+      - yatrasuraksha-db-data:/data/db # Made volume name more descriptive
+
+volumes:
+  # 4. Updated the volume name to match
+  yatrasuraksha-db-data:

@@ -1,0 +1,25 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "node_modules/@react-native-vector-icons/material-icons/Fonts/MaterialIcons.ttf",
+      "sha1": "7e02c3f005532ff4d24148567c84089756a7848a"
+    },
+    {
+      "path": "node_modules/@react-native-vector-icons/fontawesome5/Fonts/FontAwesome5_Brands.ttf",
+      "sha1": "8ab907083fecaaa2a9ec93b27f884ad74573705c"
+    },
+    {
+      "path": "node_modules/@react-native-vector-icons/fontawesome5/Fonts/FontAwesome5_Regular.ttf",
+      "sha1": "c34acd6818df6db6be41a2e331886765d601f2eb"
+    },
+    {
+      "path": "node_modules/@react-native-vector-icons/fontawesome5/Fonts/FontAwesome5_Solid.ttf",
+      "sha1": "eb8914f6b1797b45ee0883e6089d92695d9f9441"
+    },
+    {
+      "path": "node_modules/@react-native-vector-icons/ionicons/Fonts/Ionicons.ttf",
+      "sha1": "3a656ee69b64ccb1e57f1721f7659b50c1fb56ef"
+    }
+  ]
+}

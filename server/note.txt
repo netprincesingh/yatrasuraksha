@@ -1,0 +1,4 @@
+
+
+create a api for city visit & state visited
+create a api for total safety alerts
